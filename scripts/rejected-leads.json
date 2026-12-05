@@ -10,15 +10,20 @@
     "reason": "page has no student or education wording"
   },
   "typeform.com": {
-    "date": "2026-11-28",
+    "date": "2026-12-05",
     "name": "Typeform",
     "reason": "could not read page: page returned HTTP 403",
-    "tries": 1
+    "tries": 2
   },
   "webflow.com": {
-    "date": "2026-11-28",
+    "date": "2026-12-05",
     "name": "Webflow",
     "reason": "could not read page: page returned HTTP 403",
-    "tries": 1
+    "tries": 2
+  },
+  "wsj.com": {
+    "date": "2026-12-05",
+    "name": "Wall Street Journal",
+    "reason": "page does not clearly describe a student offer"
   }
 }
